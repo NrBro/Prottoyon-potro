@@ -34,6 +34,7 @@ input[type=text],textarea{width:100%;padding:8px 10px;border:1px solid var(--lin
 input:focus,textarea:focus,button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 textarea{min-height:90px;resize:vertical}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.row2>*{min-width:0}
 button{font:inherit;cursor:pointer;border-radius:6px;border:1px solid var(--line);background:#fff;padding:8px 12px;color:var(--ink)}
 button.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:600}
 button.danger{color:var(--danger)}
@@ -167,7 +168,8 @@ button.danger{color:var(--danger)}
         <div><label for="f_div">বিভাগ</label><select id="f_div"><option value="">— বেছে নিন —</option></select></div>
         <div><label for="f_di">জেলা</label><select id="f_di"><option value="">— বেছে নিন —</option></select></div>
         <div><label for="f_up">উপজেলা</label><select id="f_up"><option value="">— বেছে নিন —</option></select></div>
-        <div><label for="f_dob">জন্ম তারিখ</label><input type="text" id="f_dob" placeholder="০১/০১/২০১৫"><label for="f_dobcal" style="margin-top:6px">ক্যালেন্ডার থেকে বাছুন</label><input type="date" id="f_dobcal" min="1980-01-01" max="2030-12-31" value="" style="width:100%;padding:7px 10px;border:1px solid var(--line);border-radius:6px;font:inherit;background:#fff;color:var(--ink)"><div class="hint" id="dobWords" style="min-height:1.4em"></div></div>
+        <div><label for="f_dob">জন্ম তারিখ</label><input type="text" id="f_dob" placeholder="০১/০১/২০১৫"></div>
+        <div style="grid-column:1/-1"><label for="f_dobcal">ক্যালেন্ডার থেকে বাছুন</label><input type="date" id="f_dobcal" min="1980-01-01" max="2030-12-31" value="" style="width:100%;padding:7px 10px;border:1px solid var(--line);border-radius:6px;font:inherit;background:#fff;color:var(--ink)"><div class="hint" id="dobWords" style="min-height:1.4em"></div></div>
         <div><label for="f_roll">রোল নং</label><input type="text" id="f_roll"></div>
         <div><label for="f_gpa">অর্জিত ফলাফল</label><select id="f_gpa"><option value="">— বেছে নিন —</option><option value="অতি উত্তম">অতি উত্তম</option><option value="উত্তম">উত্তম</option><option value="সন্তোষজনক">সন্তোষজনক</option><option value="সহায়তা প্রয়োজন">সহায়তা প্রয়োজন</option></select></div>
         <div><label for="f_grade">গ্রেড</label><select id="f_grade"><option value="">— বেছে নিন —</option><option value="ক">ক</option><option value="খ">খ</option><option value="গ">গ</option><option value="ঘ">ঘ</option></select></div>
@@ -210,7 +212,7 @@ button.danger{color:var(--danger)}
 <div id="printArea"></div>
 <div id="offscreen" aria-hidden="true" style="position:absolute;left:-99999px;top:0;width:297mm;pointer-events:none"></div>
 
-<div style="text-align:center;font-size:12px;color:#7a847e;padding:14px 0 6px">সফটওয়্যার সংস্করণ: ২৫ (৫ ডিসেম্বর ২০২৬) — ফাইল পুরনো মনে হলে নতুন ফাইল নিন</div>
+<div style="text-align:center;font-size:12px;color:#7a847e;padding:14px 0 6px">সফটওয়্যার সংস্করণ: ২৬ (৫ ডিসেম্বর ২০২৬) — ফাইল পুরনো মনে হলে নতুন ফাইল নিন</div>
 <script>
 (function(){
   var BN='০১২৩৪৫৬৭৮৯';

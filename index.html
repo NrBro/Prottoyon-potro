@@ -35,6 +35,8 @@ input:focus,textarea:focus,button:focus-visible{outline:2px solid var(--accent);
 textarea{min-height:90px;resize:vertical}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .row2>*{min-width:0}
+input,select,textarea{min-width:0;max-width:100%}
+@media(max-width:900px){#f_dobcal{font-size:14px;padding:7px 8px}}
 button{font:inherit;cursor:pointer;border-radius:6px;border:1px solid var(--line);background:#fff;padding:8px 12px;color:var(--ink)}
 button.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:600}
 button.danger{color:var(--danger)}
@@ -212,7 +214,7 @@ button.danger{color:var(--danger)}
 <div id="printArea"></div>
 <div id="offscreen" aria-hidden="true" style="position:absolute;left:-99999px;top:0;width:297mm;pointer-events:none"></div>
 
-<div style="text-align:center;font-size:12px;color:#7a847e;padding:14px 0 6px">সফটওয়্যার সংস্করণ: ২৬ (৫ ডিসেম্বর ২০২৬) — ফাইল পুরনো মনে হলে নতুন ফাইল নিন</div>
+<div style="text-align:center;font-size:12px;color:#7a847e;padding:14px 0 6px">সফটওয়্যার সংস্করণ: ২৭ (৫ ডিসেম্বর ২০২৬) — ফাইল পুরনো মনে হলে নতুন ফাইল নিন</div>
 <script>
 (function(){
   var BN='০১২৩৪৫৬৭৮৯';

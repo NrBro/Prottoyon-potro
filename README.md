@@ -71,7 +71,7 @@
 
 ## 👨‍💻 নির্মাতা
 
-**কাজী রিফাত** — [btebresults.com](https://btebresults.com) · [kazirifat.pro.bd](https://kazirifat.pro.bd)
+**কাজী রিফাত** — [btebresults.com](https://btebresults.com) · [kazirifat.vercel.app](https://kazirifat.vercel.app)
 
 ## 📄 লাইসেন্স
 
